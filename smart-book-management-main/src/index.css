@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Warm bookstore palette - Enhanced */
+    --background: 35 30% 97%;
+    --foreground: 28 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 28 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 28 25% 12%;
+
+    --primary: 28 88% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 35 30% 86%;
+    --secondary-foreground: 28 25% 12%;
+
+    --muted: 35 25% 90%;
+    --muted-foreground: 28 18% 42%;
+
+    --accent: 42 98% 68%;
+    --accent-foreground: 28 25% 12%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 28% 82%;
+    --input: 35 28% 82%;
+    --ring: 28 88% 58%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 35 30% 97%;
+    --sidebar-foreground: 28 25% 12%;
+    --sidebar-primary: 28 88% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 35 30% 86%;
+    --sidebar-accent-foreground: 28 25% 12%;
+    --sidebar-border: 35 28% 82%;
+    --sidebar-ring: 28 88% 58%;
+  }
+
+  .dark {
+    --background: 28 25% 8%;
+    --foreground: 42 30% 92%;
+
+    --card: 28 20% 12%;
+    --card-foreground: 42 30% 92%;
+
+    --popover: 28 20% 12%;
+    --popover-foreground: 42 30% 92%;
+
+    --primary: 35 75% 55%;
+    --primary-foreground: 28 25% 8%;
+
+    --secondary: 28 20% 18%;
+    --secondary-foreground: 42 30% 92%;
+
+    --muted: 28 20% 18%;
+    --muted-foreground: 42 15% 65%;
+
+    --accent: 35 75% 55%;
+    --accent-foreground: 28 25% 8%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 28 20% 18%;
+    --input: 28 20% 18%;
+    --ring: 35 75% 55%;
+    
+    --sidebar-background: 28 25% 8%;
+    --sidebar-foreground: 42 30% 92%;
+    --sidebar-primary: 35 75% 55%;
+    --sidebar-primary-foreground: 28 25% 8%;
+    --sidebar-accent: 28 20% 18%;
+    --sidebar-accent-foreground: 42 30% 92%;
+    --sidebar-border: 28 20% 18%;
+    --sidebar-ring: 35 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
